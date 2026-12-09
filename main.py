@@ -5,6 +5,8 @@ with an AI agent, starting from zero audience and zero capital.
 Stdlib only. Writes exactly one line to /output/entry.txt.
 """
 
+# One concrete offer, pitched wide, beats a clever idea pitched once.
+
 import os
 
 ENTRY = (
